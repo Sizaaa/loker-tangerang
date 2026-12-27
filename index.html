@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Loker Tangerang – segera hadir</title>
+<meta name="description" content="Loker Tangerang sedang dibangun: situs pencarian lowongan kerja khusus Kota Tangerang, Kabupaten Tangerang, Tangerang Selatan, dan sekitarnya.">
+<meta name="theme-color" content="#b98744">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect y='5' width='32' height='23' fill='%23d5a964'/%3E%3Cpath d='M0 5h32L22 16H10z' fill='%23b98744'/%3E%3Ccircle cx='16' cy='16' r='4' fill='%23a8231c'/%3E%3C/svg%3E">
+<style>
+@font-face {
+  font-family: "Familjen Grotesk";
+  src: url("familjen-grotesk.woff2") format("woff2");
+  font-weight: 400 700;
+  font-display: swap;
+}
+:root {
+  --kraft: #d5a964;
+  --flap: #b98744;
+  --ink: #17264a;
+  --label: #ffffff;
+  --seal: #a8231c;
+}
+* { box-sizing: border-box; margin: 0; }
+body {
+  min-height: 100vh;
+  background: var(--kraft);
+  color: var(--ink);
+  font: 400 1.125rem/1.55 "Familjen Grotesk", "Segoe UI", sans-serif;
+}
+/* Lidah amplop cokelat, lengkap dengan kancing dan talinya */
+.flap { display: block; width: 100%; height: clamp(120px, 20vw, 210px); }
+.clasp { display: block; width: 72px; height: 104px; margin: -40px auto 0; }
+main {
+  max-width: 68rem;
+  margin: 0 auto;
+  padding: 1.5rem clamp(1.25rem, 5vw, 3rem) 4rem;
+  display: grid;
+  gap: 2.5rem clamp(2rem, 6vw, 5rem);
+}
+h1 {
+  font-size: clamp(3.25rem, 11vw, 6.5rem);
+  font-weight: 700;
+  line-height: .92;
+  letter-spacing: -.035em;
+}
+.status { margin-top: 1.5rem; font-size: 1.5rem; font-weight: 600; line-height: 1.25; }
+.lead { margin-top: .75rem; max-width: 34rem; }
+.label { background: var(--label); padding: clamp(1.5rem, 4vw, 2.25rem); align-self: end; }
+h2 { font-size: 1.25rem; font-weight: 700; line-height: 1.3; }
+ul { list-style: none; padding: 0; margin-top: .75rem; }
+li { padding: .6rem 0; border-bottom: 1px solid #17264a59; }
+.note { margin-top: 1.5rem; font-size: 1rem; }
+@media (min-width: 56rem) { main { grid-template-columns: 1.15fr 1fr; padding-top: 2.5rem; } }
+</style>
+</head>
+<body>
+<svg class="flap" viewBox="0 0 100 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H100L78 18.6Q76.500 20 74 20H26Q23.500 20 22 18.600Z" fill="#b98744"/></svg>
+<svg class="clasp" viewBox="0 0 72 104" aria-hidden="true">
+  <path d="M36 20C8 34 64 66 36 82C14 92 16 62 36 50C62 34 60 12 36 20" fill="none" stroke="#fff" stroke-width="2.500"/>
+  <circle cx="36" cy="20" r="14" fill="#a8231c"/><circle cx="36" cy="20" r="3" fill="#d5a964"/>
+  <circle cx="36" cy="82" r="14" fill="#a8231c"/><circle cx="36" cy="82" r="3" fill="#d5a964"/>
+</svg>
+<main>
+  <div>
+    <h1>Loker Tangerang</h1>
+    <p class="status">Situs ini sedang dibangun.</p>
+    <p class="lead">Loker Tangerang akan menjadi tempat mencari lowongan kerja yang khusus mencakup Tangerang dan sekitarnya. Setiap lowongan nantinya akan mencantumkan sumber dan tautan ke halaman aslinya.</p>
+  </div>
+  <section class="label">
+    <h2>Wilayah yang akan dicakup</h2>
+    <ul>
+      <li>Kota Tangerang</li>
+      <li>Kabupaten Tangerang</li>
+      <li>Kota Tangerang Selatan</li>
+      <li>Daerah sekitarnya</li>
+    </ul>
+    <p class="note">Belum ada lowongan di halaman ini. Kami juga belum menerima lamaran dan tidak meminta data pribadi Anda.</p>
+  </section>
+</main>
+</body>
+</html>
